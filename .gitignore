@@ -1,0 +1,67 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (API keys, secrets)
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+
+# Captures
+captures/
+
+# IntelliJ
+*.iws
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+
+# Keystore files
+*.jks
+*.keystore
+
+# External native build folder
+.cxx/
+
+# Google Services
+google-services.json
+
+# Environment files
+.env
+*.env
+
+# Python files
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Large ML Files (Optional)
+# *.tflite
+# *.pb
+
